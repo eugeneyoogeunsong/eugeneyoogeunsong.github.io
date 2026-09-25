@@ -1,0 +1,559 @@
+<!DOCTYPE html> <html lang="en"> <head> <meta http-equiv="Content-Type" content="text/html; charset=UTF-8"> <meta charset="utf-8"> <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no"> <meta http-equiv="X-UA-Compatible" content="IE=edge"> <title> Process vs. Outcome | Eugene (Yoogeun) Song </title> <meta name="author" content="Eugene (Yoogeun) Song "> <meta name="description" content="A hundred jump shots, two kinds of people, and why I read a p-value the way I play a hand."> <meta name="keywords" content="Yoogeun Song, Eugene Song, 송유근, neutrino physics, DUNE, particle physics, machine learning, physics-informed neural networks, quantitative research, Imperial College London"> <meta property="og:site_name" content="Eugene (Yoogeun) Song "> <meta property="og:type" content="article"> <meta property="og:title" content="Eugene (Yoogeun) Song | Process vs. Outcome"> <meta property="og:url" content="https://yoogeunsong.com/blog/2026/process-vs-outcome/"> <meta property="og:description" content="A hundred jump shots, two kinds of people, and why I read a p-value the way I play a hand."> <meta property="og:image" content="https://yoogeunsong.com/assets/img/og-image.jpg"> <meta property="og:locale" content="en"> <meta name="twitter:card" content="summary"> <meta name="twitter:title" content="Process vs. Outcome"> <meta name="twitter:description" content="A hundred jump shots, two kinds of people, and why I read a p-value the way I play a hand."> <meta name="twitter:image" content="https://yoogeunsong.com/assets/img/og-image.jpg"> <script type="application/ld+json">
+    {
+        "author":
+        {
+            "@type": "Person",
+            "name": "Eugene (Yoogeun) Song "
+        },
+        "url": "https://yoogeunsong.com/blog/2026/process-vs-outcome/",
+        "@type": "BlogPosting",
+        "description": "A hundred jump shots, two kinds of people, and why I read a p-value the way I play a hand.",
+        "headline": "Process vs. Outcome",
+        
+        "sameAs": [null,"https://inspirehep.net/authors/1790652","https://orcid.org/0000-0003-3206-1556","https://github.com/eugeneyoogeunsong","https://scholar.google.com/citations?user=6pWw3eYAAAAJ","https://www.researchgate.net/profile/Yoogeun-Song/","https://twitter.com/YoogeunSong","https://bsky.app/profile/eugeneyoogeunsong.bsky.social","https://www.linkedin.com/in/yoogeunsong"],
+        
+        "name": "Eugene (Yoogeun) Song ",
+        "@context": "https://schema.org"
+    }
+  </script> <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https:; style-src 'self' 'unsafe-inline' https:; img-src 'self' data: https:; font-src 'self' data: https:; media-src 'self' https:; frame-src 'self' https:; connect-src 'self' https:;"> <style>
+  :root {
+    --max-content-width: 930px;
+  }
+</style> <link rel="stylesheet" href="/assets/css/tailwind.css?v=50c64c15cbb9fd1ce6056fdb8bcb4b62"> <link defer rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@7.2.0/css/all.min.css" integrity="sha256-MVopmdyC2tYTiJ8wlktf0uh0v4NgT+vNdyVFepi7Q0c=" crossorigin="anonymous"> <link defer rel="stylesheet" href="https://cdn.jsdelivr.net/npm/academicons@1.9.5/css/academicons.min.css" integrity="sha256-SzrCOBJbGVFMahewkgjwnApaV2+av1DwMAA+/QGLyZw=" crossorigin="anonymous"> <link defer rel="stylesheet" href="https://cdn.jsdelivr.net/npm/scholar-icons@1.0.3/css/scholar-icons.css" integrity="sha256-VY3hHVj/hNX3fYG6wtbA6TcKJQl7+FthzGSyIB64klY=" crossorigin="anonymous"> <link defer rel="stylesheet" type="text/css" href="https://fonts.googleapis.com/css?family=Roboto:300,400,500,700|Roboto+Slab:100,300,400,500,700|Material+Icons&amp;display=swap"> <link defer rel="stylesheet" href="/assets/css/jekyll-pygments-themes-github.css?v=591dab5a4e56573bf4ef7fd332894c99" media="" id="highlight_theme_light"> <link rel="shortcut icon" href="data:image/svg+xml,&lt;svg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%20100%20100%22&gt;&lt;text%20y=%22.9em%22%20font-size=%2290%22&gt;%CE%BD&lt;/text&gt;&lt;/svg&gt;"> <link rel="stylesheet" href="/assets/css/main.css?v=3116ba77db9ee1581d05bb3e86fbf7f1"> <link rel="canonical" href="https://yoogeunsong.com/blog/2026/process-vs-outcome/"> <script src="/assets/js/theme.js?v=5286c3e4c334d0ecb8fc0c40ff4fa7ec"></script> <script> try { /* Touch it first: if an upgrade removed this function, the read throws and the catch leaves stock behaviour intact rather than half-applying. */ determineThemeSetting; determineThemeSetting = function () { var t = localStorage.getItem("theme"); return (t === "dark" || t === "light" || t === "system") ? t : "dark"; }; } catch (e) {} </script> <link defer rel="stylesheet" href="/assets/css/jekyll-pygments-themes-native.css?v=5847e5ed4a4568527aa6cfab446049ca" media="none" id="highlight_theme_dark"> <script>
+    initTheme();
+  </script> </head> <body class="fixed-top-nav "> <header> <nav id="navbar" class="navbar navbar-light navbar-expand-sm fixed-top" role="navigation"> <div class="container"> <a class="navbar-brand title font-weight-lighter" href="/"> <span class="font-weight-bold">Eugene (Yoogeun) Song</span> </a> <button class="navbar-toggler collapsed navbar-toggler-main" type="button" data-nav-toggle="navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation"> <span class="sr-only">Toggle navigation</span> <span class="icon-bar top-bar"></span> <span class="icon-bar middle-bar"></span> <span class="icon-bar bottom-bar"></span> </button> <div class="collapse navbar-collapse navbar-collapse-main" id="navbarNav"> <ul class="navbar-nav navbar-menu-list flex-nowrap"> <li class="nav-item "> <a class="nav-link" href="/">About </a> </li> <li class="nav-item "> <a class="nav-link" href="/research/">Research </a> </li> <li class="nav-item "> <a class="nav-link" href="/publications/">Publications </a> </li> <li class="nav-item "> <a class="nav-link" href="/projects/">Projects </a> </li> <li class="nav-item "> <a class="nav-link" href="/cv/">CV </a> </li> <li class="nav-item "> <a class="nav-link" href="/teaching/">Teaching </a> </li> <li class="nav-item "> <a class="nav-link" href="/interests/">Interests </a> </li> <li class="nav-item "> <a class="nav-link" href="/media/">Media &amp; Outreach </a> </li> <li class="nav-item active"> <a class="nav-link" href="/blog/">Blog </a> </li> <li class="nav-item "> <a class="nav-link" href="/contact/">Contact </a> </li> <li class="nav-item"> <button id="search-toggle" type="button" title="Search" aria-label="Open search"> <span class="nav-link">ctrl k <i class="fa-solid fa-magnifying-glass"></i></span> </button> </li> <li class="toggle-container"> <button id="light-toggle" type="button" title="Change theme" aria-label="Change color theme"> <i class="fa-half-sun-moon" id="light-toggle-system"></i> <i class="fa-solid fa-moon" id="light-toggle-dark"></i> <i class="fa-solid fa-sun" id="light-toggle-light"></i> </button> </li> </ul> </div> </div> </nav> <progress id="progress" value="0"> <div class="progress-container"> <span class="progress-bar"></span> </div> </progress> </header> <div class="container mt-5" role="main"> <div class="post"> <header class="post-header"> <h1 class="post-title">Process vs. Outcome</h1> <p class="post-meta"> Created on September 25, 2026 </p> <p class="post-tags"> <a href="/blog/2026"> <i class="fa-solid fa-calendar fa-sm"></i> 2026 </a>   ·   <a href="/blog/tag/notes"> <i class="fa-solid fa-hashtag fa-sm"></i> notes</a> </p> </header> <article class="post-content"> <div id="markdown-content"> <style>
+  .pic-duo {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-start;
+    gap: 0.75rem;
+    margin: 1.5rem 0 2rem;
+  }
+  .pic-duo img {
+    display: block;
+    flex: 0 1 0;
+    min-width: 0;
+    width: 100%;
+    height: auto;
+    border-radius: 9px;
+    background: var(--global-card-bg-color);
+  }
+  .pic-duo figcaption {
+    flex-basis: 100%;
+    font-size: 0.8rem;
+    color: var(--global-text-color-light);
+    text-align: center;
+    margin-top: 0.25rem;
+  }
+</style> <p>On my <a href="/interests/">Interests</a> page there is a paragraph, under chess and poker, that I keep coming back to. It started as a note about card games and turned out to be about everything else, so it gets a post of its own.</p> <figure class="pic-duo"> <img src="/assets/img/interests/chess-duo.jpg" alt="A chess board mid-game, gold pieces facing silver across the squares" width="880" height="1100" style="flex-grow:0.800" loading="lazy" decoding="async"> <img src="/assets/img/interests/poker-duo.jpg" alt="A scattered deck of playing cards face up on a blue cloth, a joker near the centre" width="959" height="1100" style="flex-grow:0.872" loading="lazy" decoding="async"> <figcaption>Complete information on the left; incomplete on the right. Most of life is the one on the right.</figcaption> </figure> <p>Here is the paragraph, as it stands there:</p> <blockquote> <p>So what I hold myself to is the quality of the <em>process</em>: whether the equity was counted honestly, whether the expected value was positive at the moment I committed, whether I had genuinely tried everything I possibly can and truly left no stone unturned. Outcomes still matter, but as evidence rather than as a verdict: one hand tells you almost nothing; a thousand tell you everything. You have to stay at the table long enough for the thousand to arrive. The same holds for a person, a career or a run of results: what you want is the whole process, not one part of the story. That is why I always <em>trust the process</em>, and that habit carries directly into my research: it is the conviction that the outcome I want is produced by a sound procedure repeated, and that wanting it harder produces nothing on its own. The process, and the progression through it, are the parts that are genuinely mine to control (as the Stoics said), and the only parts that improve when I work at them; and it turns out to be the same discipline that governs how I read a p-value or a backtest.</p> </blockquote> <p>That is the compressed version. The uncompressed version needs a basketball court.</p> <p><strong>A hundred jump shots.</strong> Give two people the same instruction: go and take a hundred jump shots. The first person hears a hundred repetitions of a movement, and their attention goes to the movement: where the feet are set, how high the jump is, whether the elbow stays under the ball, whether the release is the same on the ninetieth shot as on the first. The number is the container; what is inside it is the form. The second person hears a hundred, and their attention goes to the count: get to a hundred, by whichever means the ball goes through the hoop, or does not, and be done. Same court, same ball, same instruction; two entirely different afternoons.</p> <p>Neither of them is wrong, and that is what makes the difference interesting rather than moral. The second person will finish first. The first person will be better at the hundred-and-first shot. If the goal is a number today, be the second; if the goal is a shooter, be the first. However, most goals worth having are the second kind dressed up as the first: a paper count is a proxy for a research programme; a year’s returns are a proxy for a strategy; a hundred made shots are a proxy for a jump shot. Aim at the proxy directly and you can hit it while missing the thing it stood for.</p> <p><strong>Two dispositions, each with a bill attached.</strong> The process-focused person talks in terms of the journey towards something; of progression, i.e., getting a little better every day; of doing the steps in order and doing each one correctly before moving to the next. The upside is large and, in my experience, underrated: given the same amount of time, they learn far more than their outcome-focused counterpart, because a mind organised around <em>how things are done</em> transfers between domains almost for free. The form of a jump shot and the form of a proof are not the same, but the habit of attending to form is, and so the process person connects dots across fields that look unrelated from the outside (this website is, in a sense, a demonstration of that). The downside is the rabbit hole: it is entirely possible to become so absorbed in the steps that the outcome you set out for in the first place quietly drops off the table, and you surface months later, much improved, having not done the thing.</p> <p>The outcome-focused person talks in terms of control of the result, and of whichever method or route gets there. The upside is that they get the job done, usually, and on time, which is not nothing; most of the world runs on people like this, and a project with none of them on it tends to remain a project. The downside is that the learning can be thin: the job is done, and sometimes they cannot say how it was done, or which of the things they tried was the one that worked, so the next job starts closer to zero than it should. One disposition compounds knowledge and risks never cashing it in; the other cashes in reliably and risks never compounding.</p> <p><strong>It shapes the person.</strong> What struck me is that this is not merely a habit of attention; it hardens into a disposition. Do the hundred with your eyes on the form for long enough and you become someone who sees form everywhere, i.e., someone who, handed any task, first asks how it is done well. Do it with your eyes on the count and you become someone who first asks what done looks like, and works backwards from there. The personality literature noticed this too. In <a href="https://lindaberens.com/resources/methodology-articles/interaction-styles/" rel="external nofollow noopener" target="_blank">Linda Berens’ Interaction Styles</a>, one of the axes along which the four styles are sorted is precisely a focus on <em>outcome</em> against a focus on <em>process</em>: two of the styles are organised around getting the result or controlling its quality, and the other two around having a process or being inside one. A caveat belongs here, and it is the process-focused person’s caveat: very little of personality typology, Berens’ work included, sits inside the scientific realm as of now; these are descriptive frameworks built on observation and Jungian tradition, not measured constructs with the predictive track record that, say, the five-factor model has accumulated. I cite it as a vocabulary that happens to name the distinction well, not as evidence for it. Whether the habit builds the person or the person chooses the habit is, I suspect, a loop rather than an arrow; either way, I know which side of that axis I sit on, and I knew it from the basketball court before I knew it from any framework.</p> <p><strong>Why it governs how I read a number.</strong> Poker is where I learned this properly, because poker punishes the outcome view within an evening. You can play a hand perfectly and lose it; you can play it badly and win. Judge yourself by the outcome and you will learn the wrong lessons quickly and with great confidence. Judge yourself by the process, i.e., by whether the decision was correct given what could be known when it was made, and the outcomes start to mean something, but only in aggregate: one hand is noise, a thousand are data. Research is the same game with a slower clock. A p-value is one hand. A backtest is one hand. The question a process-focused person asks of either is not “did it come out the way I wanted?” but “would this procedure, repeated, keep producing it?” That is the whole of what a calibrated result is, and it is also, not by coincidence, the only question that survives someone checking your work.</p> <p>So: form first, count second, and stay at the table long enough for the count to become evidence. That is the paragraph, uncompressed. I will keep coming back to it.</p> <div class="li-card-wrap" id="li-badge-wrap"> <div class="li-card"> <a class="li-card-head" href="https://www.linkedin.com/in/yoogeunsong" target="_blank" rel="noopener noreferrer" aria-label="Eugene (Yoogeun) Song on LinkedIn"> <span class="li-card-wordmark">Linked<span class="li-card-in">in</span></span> </a> <div class="li-card-body"> <a class="li-card-photo-link" href="https://www.linkedin.com/in/yoogeunsong" target="_blank" rel="noopener noreferrer"> <img class="li-card-photo" src="/assets/img/linkedin_card_photo.jpg" alt="Eugene (Yoogeun) Song" loading="lazy" width="132" height="132"> </a> <div class="li-card-text"> <a class="li-card-name" href="https://www.linkedin.com/in/yoogeunsong" target="_blank" rel="noopener noreferrer">Eugene (Yoogeun) Song</a> <p class="li-card-headline">Neutrino Physics @ Imperial College London, DUNE &amp; NOvA Collab || Machine Learning || Quantum Computing || Quant Researcher || Multidisciplinary Scientist || Physics × ML × QC × Quant || 🇬🇧 London-based (2023–Present)</p> <p class="li-card-org"><a href="https://www.linkedin.com/school/imperial-college-london/" target="_blank" rel="noopener noreferrer">Imperial College London</a> | <a href="https://www.linkedin.com/school/imperial-college-london/" target="_blank" rel="noopener noreferrer">Imperial College London</a></p> <a class="li-card-btn" href="https://www.linkedin.com/in/yoogeunsong" target="_blank" rel="noopener noreferrer">View profile</a> </div> </div> </div> </div> <style>
+  /* Theme-aware palette.
+     ---------------------
+     The card body already followed the theme (--global-card-bg-color), but the
+     header strip, the wordmark and the button were hardcoded to the light-mode
+     values, so in dark mode a beige strip sat on a near-black card and
+     LinkedIn blue #0a66c2 fell to about 2.5:1 against it - under the 4.5:1
+     floor, i.e. genuinely hard to read rather than merely off-key.
+
+     Everything that needs to differ is a variable here, overridden once below.
+
+     Dark values, and why:
+       head-bg  #252534  an indigo-tinted charcoal, clearly lifted off the
+                         #1c1c26 card body so the strip still reads as a
+                         separate surface. In the site's own hue family rather
+                         than LinkedIn's navy, so the card belongs to the page.
+       brand    #70b5f9  LinkedIn's own dark-mode blue, not an invention. About
+                         7:1 on the strip, and it keeps the badge recognisably
+                         LinkedIn instead of going plain white.
+       on-brand #14141a  sits inside the brand-filled "in" box and the filled
+                         button, where dark-on-light is the readable direction. */
+  .li-card-wrap {
+    --li-head-bg: #e7e2dc;
+    --li-head-bg-hover: #ddd7cf;
+    --li-brand: #0a66c2;
+    --li-on-brand: #ffffff;
+    --li-shadow: rgba(0, 0, 0, 0.12);
+
+    display: flex;
+    justify-content: center;
+    margin: 2rem 0 1.5rem;
+  }
+  html[data-theme="dark"] .li-card-wrap {
+    --li-head-bg: #252534;
+    --li-head-bg-hover: #2e2e40;
+    --li-brand: #70b5f9;
+    --li-on-brand: #14141a;
+    /* A black shadow is invisible on a near-black page, so lift with light. */
+    --li-shadow: rgba(0, 0, 0, 0.5);
+  }
+  .li-card {
+    width: 100%;
+    max-width: 620px;
+    border: 1px solid var(--global-divider-color);
+    border-radius: 10px;
+    overflow: hidden;
+    background: var(--global-card-bg-color);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    transition: box-shadow 0.18s ease, transform 0.18s ease;
+  }
+  .li-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 18px var(--li-shadow);
+  }
+
+  /* Header strip, and itself a link to the profile. Made a block-level anchor so
+     the whole strip is the hit target rather than just the glyphs, which matters
+     most on touch. text-decoration is cleared because the theme underlines links. */
+  .li-card-head {
+    display: block;
+    background: var(--li-head-bg);
+    padding: 1.15rem 1.5rem;
+    text-decoration: none;
+    border: 0;
+    transition: background 0.15s ease;
+  }
+  .li-card-head:hover {
+    background: var(--li-head-bg-hover);
+    text-decoration: none;
+  }
+  .li-card-wordmark {
+    font-size: 1.55rem;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    color: var(--li-brand);
+    line-height: 1;
+  }
+  .li-card-in {
+    display: inline-block;
+    background: var(--li-brand);
+    color: var(--li-on-brand);
+    border-radius: 5px;
+    padding: 0 0.18em;
+    margin-left: 0.06em;
+  }
+  .li-card-logomark {
+    display: block;
+    height: 1.55rem;
+    width: auto;
+  }
+
+  /* Two columns on anything wider than a phone; a single stacked column below.
+     Flex-wrap does the switch, so there is no second breakpoint to keep in sync:
+     when the text column can no longer hold its min-width the row simply wraps. */
+  .li-card-body {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-start;
+    gap: 1.5rem;
+    padding: 1.6rem 1.75rem 1.75rem;
+  }
+  .li-card-photo-link {
+    display: block;
+    flex: 0 0 auto;
+    border: 0;
+  }
+  .li-card-photo {
+    width: 132px;
+    height: 132px;
+    border-radius: 50%;
+    object-fit: cover;
+    display: block;
+  }
+  .li-card-text {
+    flex: 1 1 260px;
+    min-width: 0;
+  }
+  .li-card-name {
+    display: block;
+    font-size: 1.5rem;
+    font-weight: 700;
+    line-height: 1.25;
+    color: var(--global-text-color);
+    text-decoration: none;
+    margin-bottom: 0.5rem;
+  }
+  .li-card-name:hover {
+    color: var(--li-brand);
+    text-decoration: underline;
+  }
+  .li-card-headline {
+    font-size: 0.97rem;
+    line-height: 1.45;
+    color: var(--global-text-color);
+    margin: 0 0 0.75rem;
+  }
+  .li-card-org {
+    font-size: 0.86rem;
+    line-height: 1.4;
+    color: var(--global-text-color-light);
+    margin: 0 0 1.15rem;
+  }
+  .li-card-org a {
+    color: inherit;
+    text-decoration: none;
+  }
+  .li-card-org a:hover {
+    color: var(--li-brand);
+    text-decoration: underline;
+  }
+  .li-card-btn {
+    display: inline-block;
+    padding: 0.6rem 1.5rem;
+    border: 1.5px solid var(--li-brand);
+    border-radius: 999px;
+    color: var(--li-brand);
+    background: transparent;
+    font-size: 1.05rem;
+    font-weight: 600;
+    text-decoration: none;
+    transition: background 0.15s ease, color 0.15s ease;
+  }
+  .li-card-btn:hover {
+    background: var(--li-brand);
+    color: var(--li-on-brand);
+    text-decoration: none;
+  }
+
+  @media (max-width: 560px) {
+    .li-card-head { padding: 1rem 1.2rem; }
+    .li-card-body { padding: 1.35rem 1.2rem 1.5rem; gap: 1.1rem; }
+    .li-card-photo { width: 96px; height: 96px; }
+    .li-card-name { font-size: 1.25rem; }
+    .li-card-headline { font-size: 0.92rem; }
+    .li-card-btn { font-size: 0.97rem; padding: 0.55rem 1.3rem; }
+  }
+</style> <script>
+  // Repositioning only, ported unchanged from linkedin_badge.liquid so the
+  // after_heading / before_heading / before / append_to options keep working.
+  // Unlike the old badge there is no third-party script to race against, so
+  // this can run whenever the DOM is ready.
+  (function () {
+    var MOVE_BEFORE = "";
+    var BEFORE_HEADING = "";
+    var AFTER_HEADING = "";
+    var APPEND_TO = "";
+    if (!MOVE_BEFORE && !BEFORE_HEADING && !AFTER_HEADING && !APPEND_TO) return;
+
+    function headingByText(text) {
+      var want = text.trim().toLowerCase();
+      var hs = document.querySelectorAll(".post h1, .post h2, .post h3, h1, h2, h3");
+      for (var i = 0; i < hs.length; i++) {
+        if (hs[i].textContent.trim().toLowerCase() === want) return hs[i];
+      }
+      return null;
+    }
+
+    function reposition() {
+      var wrap = document.getElementById("li-badge-wrap");
+      if (!wrap) return;
+
+      if (AFTER_HEADING) {
+        var h = headingByText(AFTER_HEADING);
+        if (h && h.parentNode) {
+          h.parentNode.appendChild(wrap);
+          return;
+        }
+      }
+
+      var target = null;
+      if (BEFORE_HEADING) target = headingByText(BEFORE_HEADING);
+      if (!target && MOVE_BEFORE) {
+        var sels = MOVE_BEFORE.split(",");
+        for (var i = 0; i < sels.length; i++) {
+          target = document.querySelector(sels[i].trim());
+          if (target) break;
+        }
+      }
+      if (target && target.parentNode) {
+        target.parentNode.insertBefore(wrap, target);
+        return;
+      }
+      if (APPEND_TO) {
+        var container = null;
+        var cs = APPEND_TO.split(",");
+        for (var k = 0; k < cs.length; k++) {
+          container = document.querySelector(cs[k].trim());
+          if (container) break;
+        }
+        if (container) container.appendChild(wrap);
+      }
+    }
+
+    if (document.readyState === "loading") {
+      document.addEventListener("DOMContentLoaded", reposition);
+    } else {
+      reposition();
+    }
+  })();
+</script> </div> </article> <br> <hr> <br> <h2 class="text-3xl font-semibold mb-4 mt-12">Enjoy Reading This Article?</h2> <p class="mb-2">Here are some more articles you might like to read next:</p> <ul class="list-disc pl-7 my-3 space-y-2 marker:text-[var(--global-theme-color)]"> <li class="leading-relaxed"> <a class="underline decoration-1 hover:text-[var(--global-hover-color)]" href="/blog/2026/hello/">Four careers, one problem</a> </li> </ul> </div> </div> <footer class="fixed-bottom" role="contentinfo"> <div class="container mt-0"> © Copyright 2026 Eugene (Yoogeun) Song . © Yoogeun Song. Built with <a href="https://jekyllrb.com/" target="_blank" rel="external nofollow noopener">Jekyll</a> and the <a href="https://github.com/alshedivat/al-folio" rel="external nofollow noopener" target="_blank">al-folio</a> theme. Hosted on <a href="https://pages.github.com/" target="_blank" rel="external nofollow noopener">GitHub Pages</a>. <span class="affil-rail"><a class="affil-rail-link" href="https://www.imperial.ac.uk/physics/" target="_blank" rel="noopener noreferrer" title="Department of Physics, Imperial College London"><img class="affil-rail-crest" src="/assets/img/logos/imperial-crest.png" alt="" width="42" height="40" loading="lazy"><img class="affil-rail-mark" src="/assets/img/logos/imperial.svg" alt="Imperial College London" width="88" height="10" loading="lazy"><span class="affil-rail-cap">Department of Physics</span></a></span> Last updated: September 25, 2026. </div> </footer> <script>
+  window.alFolio = {
+    compatBootstrap: false
+  };
+</script> <script src="/assets/js/nav-toggle.js?v=141bd79a73ebc0f0b6ea58e440ae79fc"></script> <script defer src="https://cdn.jsdelivr.net/npm/masonry-layout@4.2.2/dist/masonry.pkgd.min.js" integrity="sha256-Nn1q/fx0H7SNLZMQ5Hw5JLaTRZp0yILA/FRexe19VdI=" crossorigin="anonymous"></script> <script defer src="https://cdn.jsdelivr.net/npm/imagesloaded@5.0.0/imagesloaded.pkgd.min.js" integrity="sha256-htrLFfZJ6v5udOG+3kNLINIKh2gvoKqwEhHYfTTMICc=" crossorigin="anonymous"></script> <script defer src="/assets/js/masonry.js?v=e49affc7bd2646f6acdad1dbe02c2359" type="text/javascript"></script> <script defer type="text/javascript" id="MathJax-script" src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-mml-chtml.js" integrity="sha256-MASABpB4tYktI2Oitl4t+78w/lyA+D7b/s9GEP0JOGI=" crossorigin="anonymous"></script> <script src="/assets/al_math/js/mathjax-setup.js"></script> <script src="/assets/js/tooltips-setup.js?v=fe487e99db6c43751e6e7bdb2d6a0611"></script> <script src="/assets/js/no_defer.js?v=53b1b1a645525975c963ce8bf8bfefcf"></script> <script defer src="/assets/js/common.js?v=87baac90f765f2f3362dcf6aaf312a8a"></script> <script defer src="/assets/js/copy_code.js?v=c8a01c11a92744d44b093fc3bda915df" type="text/javascript"></script> <script defer src="/assets/js/jupyter_new_tab.js?v=896d254890d9b47f0281f63bfccf0dee"></script> <script async src="https://d1bxh8uas1mnw7.cloudfront.net/assets/embed.js"></script> <script async src="https://badge.dimensions.ai/badge.js"></script> <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "c252e3e32e6a4c61b81b4b8aed9243ed"}'></script> <script defer src="https://cdn.jsdelivr.net/npm/medium-zoom@1.1.0/dist/medium-zoom.min.js" integrity="sha256-ZgMyDAIYDYGxbcpJcfUnYwNevG/xi9OHKaR/8GK+jWc=" crossorigin="anonymous"></script> <script defer src="/assets/al_img_tools/js/zoom.js"></script> <script defer src="/assets/js/progress-bar.js?v=499464c5c63ced6cf7ad62509f1e2610" type="text/javascript"></script> <script src="https://cdn.jsdelivr.net/npm/vanilla-back-to-top@7.2.1/dist/vanilla-back-to-top.min.js" integrity="sha256-uMJJ3EoTyfRBoTbR+lrfu1uRQ87RZG8AR3cVNuQVeFg=" crossorigin="anonymous"></script> <script>
+    addBackToTop();
+  </script> <script type="module" src="/assets/al_search/js/search/ninja-keys.min.js"></script> <ninja-keys hidebreadcrumbs noautoloadmdicons placeholder="Type to start searching"></ninja-keys> <script src="/assets/al_search/js/search-setup.js"></script> <script>
+// get the ninja-keys element
+const ninja = document.querySelector('ninja-keys');
+
+// add the home and posts menu items
+ninja.data = [{
+    id: "nav-about",
+    title: "About",
+    section: "Navigation",
+    handler: () => {
+      window.location.href = "/";
+    },
+  },{id: "nav-research",
+          title: "Research",
+          description: "Multiple tracks, one method: inference under uncertainty.",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/research/";
+          },
+        },{id: "nav-publications",
+          title: "Publications",
+          description: "Peer-reviewed papers, preprints and work in progress, generated automatically from BibTeX.",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/publications/";
+          },
+        },{id: "nav-projects",
+          title: "Projects",
+          description: "Research programmes and code across particle physics, astrophysics, machine learning, quantum computing, and markets.",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/projects/";
+          },
+        },{id: "nav-cv",
+          title: "CV",
+          description: "Education, research experience, awards and skills. A PDF version is available above.",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/cv/";
+          },
+        },{id: "nav-teaching",
+          title: "Teaching",
+          description: "How I teach, the summaries I have made public, and how to reach me about tutoring.",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/teaching/";
+          },
+        },{id: "nav-interests",
+          title: "Interests",
+          description: "What I do when I am not doing physics, and a few things I will happily talk about for hours.",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/interests/";
+          },
+        },{id: "nav-media-amp-outreach",
+          title: "Media &amp; Outreach",
+          description: "Two decades of press, documentaries and public engagement, and where to find the originals.",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/media/";
+          },
+        },{id: "nav-blog",
+          title: "Blog",
+          description: "",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/blog/";
+          },
+        },{id: "nav-contact",
+          title: "Contact",
+          description: "The best ways to reach me.",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/contact/";
+          },
+        },{id: "post-process-vs-outcome",
+        
+          title: "Process vs. Outcome",
+        
+        description: "A hundred jump shots, two kinds of people, and why I read a p-value the way I play a hand.",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2026/process-vs-outcome/";
+          
+        },
+      },{id: "post-four-careers-one-problem",
+        
+          title: "Four careers, one problem",
+        
+        description: "Relativity, neural networks, neutrinos, qubits and markets are the same exercise wearing different clothes.",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2026/hello/";
+          
+        },
+      },{id: "news-msc-thesis-on-physics-informed-ml-for-real-time-atrial-fibrillation-mapping-projects-3-atripinn-awarded-the-highest-grade-at-imperial-https-www-imperial-ac-uk-physics-under-prof-david-colling-https-profiles-imperial-ac-uk-d-colling-and-dr-nick-linton-https-profiles-imperial-ac-uk-nick-linton-and-i-stayed-on-as-a-research-assistant-on-the-project-for-a-further-year-until-the-end-of-september-2026",
+          title: 'MSc thesis on [**physics-informed ML for real-time atrial fibrillation mapping**](/projects/3_atripinn/) awarded the highest...',
+          description: "",
+          section: "News",},{id: "news-began-an-independent-quantitative-research-projects-4-quant-practice-alongside-my-physics-work-alpha-under-non-stationary-market-dynamics",
+          title: 'Began an independent [quantitative research](/projects/4_quant/) practice alongside my physics work: alpha under non-stationary...',
+          description: "",
+          section: "News",},{id: "news-attended-the-royal-astronomical-society-https-ras-ac-uk-early-career-researchers-meeting-organised-by-former-ucl-colleague-dr-ruth-kelly-https-www-linkedin-com-in-ruth-kelly-02367b214-with-a-careers-panel-spanning-academia-industry-teaching-and-public-engagement-the-highlight-was-finally-meeting-dr-robert-massey-https-www-linkedin-com-in-robertmassey1969-deputy-executive-director-of-the-ras-back-in-2018-he-gave-korean-broadcaster-sbs-a-television-https-yoogeunsong-com-media-interview-explaining-my-first-author-mnras-letters-paper-https-academic-oup-com-mnrasl-article-471-1-l135-4036899-on-enhanced-gamma-radiation-from-extremely-rotating-black-holes-published-when-i-was-19-see-more-https-www-linkedin-com-feed-update-urn-li-activity-7395550136929583104",
+          title: 'Attended the [Royal Astronomical Society](https://ras.ac.uk/) Early Career Researchers meeting, organised by former UCL...',
+          description: "",
+          section: "News",},{id: "news-travelled-to-paris-france-to-meet-and-interview-quant-finance-professionals-who-came-to-the-field-from-physics-phds-several-now-at-cfm-https-www-cfm-com-and-elsewhere-including-dr-léonard-lehoucq-https-www-linkedin-com-in-l-c3-a9onard-lehoucq-9a0204332-at-cfm-and-dr-imen-al-samarai-https-www-linkedin-com-in-imenalsamarai-a-good-friend-and-a-mentor",
+          title: 'Travelled to Paris, France, to meet and interview quant finance professionals who came...',
+          description: "",
+          section: "News",},{id: "news-starting-my-phd-cv-technically-my-second-one-on-dune-projects-1-dune-and-nova-projects-2-nova-at-imperial-college-london-https-www-imperial-ac-uk-this-year-supervised-by-dr-linda-cremonesi-https-profiles-imperial-ac-uk-l-cremonesi",
+          title: 'Starting my [PhD](/cv/) - technically my second one - on [DUNE](/projects/1_dune/) and [NOvA](/projects/2_nova/)...',
+          description: "",
+          section: "News",},{id: "news-attended-icml-2026-https-icml-cc-and-met-up-with-imperial-college-london-https-www-imperial-ac-uk-folks-halfway-across-the-world-dr-thomas-varsavsky-https-www-linkedin-com-in-thomasvarsavsky-physics-alum-co-founder-at-adexis-https-www-linkedin-com-company-adexis-ai-and-rose-cymbler-https-www-linkedin-com-in-rose-cymbler-msc-business-analytics-co-founder-amp-cto-at-talia-https-www-linkedin-com-company-talia-legal-wonderful-discussions-all-round-see-more-https-www-linkedin-com-feed-update-urn-li-activity-7481254988317356032",
+          title: 'Attended [ICML 2026](https://icml.cc/) and met up with [Imperial College London](https://www.imperial.ac.uk/) folks halfway across...',
+          description: "",
+          section: "News",},{id: "news-started-a-part-time-role-with-us-startup-singularity-quantum-https-singularityquantum-com-working-on-quantum-enhanced-computational-fluid-dynamics-https-yoogeunsong-com-projects-5-singularity-️",
+          title: 'Started a part-time role with US startup [Singularity Quantum](https://singularityquantum.com/), working on quantum-enhanced [computational...',
+          description: "",
+          section: "News",},{id: "projects-early-universe-cosmology",
+          title: 'Early-universe cosmology',
+          description: "Geodesic congruences and anisotropic shear in a Bianchi type I universe.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/10_cosmology/";
+            },},{id: "projects-dune-near-detector-reconstruction",
+          title: 'DUNE - Near Detector reconstruction',
+          description: "Systematics-aware ML reconstruction and MCMC inference for precision neutrino oscillation measurements.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/1_dune/";
+            },},{id: "projects-nova-oscillations-with-data-on-the-ground",
+          title: 'NOvA - oscillations with data on the ground',
+          description: "Electron-neutrino appearance and muon-neutrino disappearance on Fermilab&#39;s running long-baseline experiment.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/2_nova/";
+            },},{id: "projects-atripinn",
+          title: 'AtriPINN',
+          description: "Physics-informed neural networks for real-time atrial fibrillation mapping from grid electrograms.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/3_atripinn/";
+            },},{id: "projects-quantitative-research",
+          title: 'Quantitative research',
+          description: "Numerics, stocks, derivatives etc. - all quantitative, not using the traditional qualitative approaches.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/4_quant/";
+            },},{id: "projects-quantum-accelerated-cfd-singularity-quantum",
+          title: 'Quantum-accelerated CFD - Singularity Quantum',
+          description: "Augmenting the computational fluid dynamics model behind non-invasive cardiovascular diagnostics.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/5_singularity/";
+            },},{id: "projects-sagittarius-a-variability",
+          title: 'Sagittarius A* variability',
+          description: "GRMHD and radiative transfer modelling of the Galactic Centre black hole.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/6_sgra/";
+            },},{id: "projects-modified-blandford-znajek-energy-extraction",
+          title: 'Modified Blandford–Znajek energy extraction',
+          description: "Reformulating how a rotating black hole gives up its energy, through the frame-dragged force-free magnetosphere.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/7_kerr/";
+            },},{id: "projects-higgs-portal-to-dark-matter",
+          title: 'Higgs portal to dark matter',
+          description: "Invisible Higgs decays as a probe of a hidden sector.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/8_higgs/";
+            },},{id: "projects-gamma-radiation-from-black-hole-magnetospheres",
+          title: 'Gamma radiation from black hole magnetospheres',
+          description: "Lepton accelerators near the event horizon, and the very-high-energy emission they produce.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/9_gamma/";
+            },},{
+        id: 'social-email',
+        title: 'email',
+        section: 'Socials',
+        handler: () => {
+          window.open("mailto:%79%67%73%6F%6E%67%31%30%30%34@%67%6D%61%69%6C.%63%6F%6D", "_blank");
+        },
+      },{
+        id: 'social-cv',
+        title: 'CV',
+        section: 'Socials',
+        handler: () => {
+          window.open("/assets/pdf/Yoogeun_Song_CV.pdf", "_blank");
+        },
+      },{
+        id: 'social-inspire',
+        title: 'Inspire HEP',
+        section: 'Socials',
+        handler: () => {
+          window.open("https://inspirehep.net/authors/1790652", "_blank");
+        },
+      },{
+        id: 'social-orcid',
+        title: 'ORCID',
+        section: 'Socials',
+        handler: () => {
+          window.open("https://orcid.org/0000-0003-3206-1556", "_blank");
+        },
+      },{
+        id: 'social-github',
+        title: 'GitHub',
+        section: 'Socials',
+        handler: () => {
+          window.open("https://github.com/eugeneyoogeunsong", "_blank");
+        },
+      },{
+        id: 'social-scholar',
+        title: 'Google Scholar',
+        section: 'Socials',
+        handler: () => {
+          window.open("https://scholar.google.com/citations?user=6pWw3eYAAAAJ", "_blank");
+        },
+      },{
+        id: 'social-researchgate',
+        title: 'ResearchGate',
+        section: 'Socials',
+        handler: () => {
+          window.open("https://www.researchgate.net/profile/Yoogeun-Song/", "_blank");
+        },
+      },{
+        id: 'social-x',
+        title: 'X',
+        section: 'Socials',
+        handler: () => {
+          window.open("https://twitter.com/YoogeunSong", "_blank");
+        },
+      },{
+        id: 'social-bluesky',
+        title: 'Bluesky',
+        section: 'Socials',
+        handler: () => {
+          window.open("https://bsky.app/profile/eugeneyoogeunsong.bsky.social", "_blank");
+        },
+      },{
+        id: 'social-linkedin',
+        title: 'LinkedIn',
+        section: 'Socials',
+        handler: () => {
+          window.open("https://www.linkedin.com/in/yoogeunsong", "_blank");
+        },
+      },{
+      id: 'light-theme',
+      title: 'Change theme to light',
+      description: 'Change the theme of the site to Light',
+      section: 'Theme',
+      handler: () => {
+        setThemeSetting("light");
+      },
+    },
+    {
+      id: 'dark-theme',
+      title: 'Change theme to dark',
+      description: 'Change the theme of the site to Dark',
+      section: 'Theme',
+      handler: () => {
+        setThemeSetting("dark");
+      },
+    },
+    {
+      id: 'system-theme',
+      title: 'Use system default theme',
+      description: 'Change the theme of the site to System Default',
+      section: 'Theme',
+      handler: () => {
+        setThemeSetting("system");
+      },
+    },];
+
+</script> <script src="/assets/al_search/js/shortcut-key.js"></script> </body> </html>

@@ -7,7 +7,7 @@ importance: 1
 category: Quantum Computing
 ---
 
-**[Singularity Quantum](https://singularityquantum.com/) · part-time · 2026 – present · California, USA · with [Dr Victoria Rolandi](https://www.linkedin.com/in/victoria-rolandi-b0bb25160/), [Dr Austin Tapp](https://www.linkedin.com/in/austintapp/) and [Prof Doyeol (David) Ahn](https://www.linkedin.com/in/doyeol-david-ahn-06165558/)**
+**[Singularity Quantum](https://singularityquantum.com/) · part-time research & consulting · 2026 – present · California, USA · with [Dr Victoria Rolandi](https://www.linkedin.com/in/victoria-rolandi-b0bb25160/), [Dr Austin Tapp](https://www.linkedin.com/in/austintapp/) and [Prof Doyeol (David) Ahn](https://www.linkedin.com/in/doyeol-david-ahn-06165558/)**
 
 {% include affiliations.liquid logos="singularity" label="" %}
 
@@ -29,6 +29,8 @@ category: Quantum Computing
 </figure>
 
 **My role.** I work part-time with their computational fluid dynamics (CFD) engineers (among them [Victoria Rolandi](https://www.linkedin.com/in/victoria-rolandi-b0bb25160/)) on augmenting and enhancing the CFD model, the classical solver that the quantum work is built around. My contribution is technical and methodological throughout: fluid-dynamics modelling, numerics, the underlying physics, the quantum computing side, and ML and software engineering; in other words, the Navier–Stokes equations, the boundary conditions that decide whether their solution can be trusted, and the quantum-classical layer that solves them. Cardiology is neither my interest nor my expertise: that sits entirely with my collaborators. I have learned only what the modelling demands, enough coronary anatomy and haemodynamics to know what the geometry and the pressure ratio actually mean, and no further.
+
+**The consulting side.** Alongside the research I also do consulting work for the company, on the same ground: the physics, the numerics, the ML and the quantum computing side, together with the technologies and markets moving around them. The two are not separate jobs so much as two ends of one; it is far easier to advise on a model when you have had your hands inside it.
 
 **The governing equations.** Coronary blood flow is modelled as an incompressible fluid, so the solver is working on the incompressible Navier–Stokes equations:
 
